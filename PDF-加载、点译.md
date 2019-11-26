@@ -14,4 +14,4 @@ PDF.js 有些缺点 ：
 &ensp;&ensp;&ensp;&ensp;缺失空格这一点会严重影响点译，经过一些 workaround， PDF的点译就只能在单个网页元素内进行。  PDF 的格式很复杂多样，比如，有的PDF文件被 PDF.js 渲染出来后，每个英文字母都各自分散在单独的 span 节点中，这我就无奈何了。
 
 ### 直接打开 PDF
-有别于在 mdx 中内嵌 PDF， 平典App将支持直接打开 PDF 文件， 尽请期待 ~
+有别于在 mdx 中内嵌 PDF， 平典App将支持直接打开 PDF 文件， 敬请期待 ~
